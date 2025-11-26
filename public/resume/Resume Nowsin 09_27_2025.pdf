@@ -1,0 +1,40 @@
+NOWSIN ANZUM MOZUMDER
+Irving TX 75061 - nowsin4408@gmail.com - linkedin.com/in/nowsinanzummozumder
+https://nowsin-anzum-mozumder-portfolio.my.canva.site/
+EDUCATION
+Bachelor of Science in Software Engineering - The University of Texas at Dallas, Richardson TX Dec 2025
+Coursework : Data Structure and Algorithms, Software Engineering, Database Systems, Operating
+Systems,Software Architecture, Automata Theory, Software Project Planning
+EXPERIENCE
+Software Engineering Intern Jul 2025 – September 2025
+Impekable
+● Built a scalable Python system using YouTube Data API and youtube_transcript_api to extract metadata and
+transcripts from 8,000+ videos, achieving 97% extraction accuracy and automating periodic ingestion to keep
+knowledge bases up to date without manual effort.
+● Optimized transcript processing time from 12 hours to under 2 minutes per video, saving over 2,400 engineering
+hours, and implemented automated metadata and thumbnail retrieval to enhance datasets for analytics and demos
+Artificial Intelligence Agent Developer Intern Jul 2025 – September 2025
+NeuralSeek
+● Conduct research on AI trends and competitive analysis to inform product strategy, explore Agentic AI concepts
+like RAGs and semantic scoring for workflow orchestration, and balance innovation with ethical AI design while
+collaborating on live projects.
+AI and Machine Learning Mentor at Artificial Intelligence Society Feb 2025 – June 2025
+University of Texas at Dallas
+● Developed EcoTrack, a machine learning project analyzing energy consumption to reduce waste by predicting
+future usage with a model trained and processed with more than 18,000 datasets as well as providing guidance on
+algorithm development, code review, and research best practices, resulting in the team’s successful delivery and
+recognition during a 4-month competition among 17 groups.
+PROJECTS
+InvestAssure – AI-Powered Investment Suggestion App | React, Flask, Python, spaCy, HTML/CSS,
+JavaScript, REST APIs, NLP, Firebase
+● Aggregated and analyzed over 110 stock data points and 55+ news articles across 6 companies via live APIs,
+enabling real-time investment risk assessment, building an automated risk scoring engine combining market,
+liquidity, and sentiment factors with custom weighting, improving decision-making accuracy for investors.
+● Implemented NLP-driven news sentiment analysis with VADER, achieving 92% accuracy in flagging negative
+headlines and dynamically adjusting risk scores.
+● Delivered a full-stack MVP in under 24 hours as part of a 4-person team, earning recognition for technical
+execution and creativity.
+SKILLS
+● Language: Java, Python, C++/C, JavaScript, SQL, HTML, CSS, BASH
+● Tools & Frameworks: React, Shadcn UI, Node.js, Flask, Tensorflow, NumPy, Node.js, REST APIs, Git, GitHub,
+Postman, UNIX, Figma, VSCode, Google Cloud APIs, FireBase, SupaBase, MySQL
